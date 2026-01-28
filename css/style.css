@@ -1,0 +1,74 @@
+@charset "UTF-8";
+main {
+  background-color: rgb(33, 37, 41);
+}
+
+.main-imagen-texto {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  padding-top: 3rem;
+}
+.main-imagen-texto h2 {
+  color: rgb(255, 255, 255);
+  display: flex;
+  align-items: center;
+}
+.main-imagen-texto p {
+  color: rgb(255, 255, 255);
+}
+.main-imagen-texto img {
+  width: 25rem;
+  border-radius: 50%;
+}
+
+.main-wilmer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.main-sobremi {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  height: 100%;
+  padding-top: 2rem;
+  color: aliceblue;
+}
+.main-sobremi h1 {
+  text-transform: uppercase;
+}
+.main-sobremi p {
+  font-weight: 450;
+  padding: 1rem 1rem;
+  max-width: 43.75rem;
+  margin: 2rem auto 0;
+  line-height: 1.6;
+}
+
+.main-proyectos {
+  padding-bottom: 3rem;
+}
+.main-proyectos h5 {
+  color: rgb(255, 255, 255);
+  display: flex;
+  justify-content: center;
+  text-transform: uppercase;
+  padding-bottom: 1rem;
+}
+
+.proyectos-enlaces {
+  display: flex;
+  justify-content: center;
+}
+.proyectos-enlaces img {
+  width: 20rem;
+}
+
+body {
+  padding-top: 3.125rem; /* ajustá si el navbar es más alto */
+}
+
+/*# sourceMappingURL=style.css.map */
